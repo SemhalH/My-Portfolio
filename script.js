@@ -7,16 +7,6 @@ const roles = [
   "I'm a UI/UX Designer"
 ];
 
-// github = your repo link, live = demo link (leave "" to hide it)
-// const projects = [
-//   { name: "AI Image Generator",   tags: ["React", "Node"],       icon: "bi-stars",         github: "https://github.com/", live: "#" },
-//   { name: "E-Commerce Platform",  tags: ["Next.js", "Stripe"],   icon: "bi-cart3",         github: "https://github.com/", live: "#" },
-//   { name: "Portfolio Website",    tags: ["Vue", "Tailwind"],     icon: "bi-person-badge",  github: "https://github.com/", live: "#" },
-//   { name: "Task Manager App",     tags: ["Vue", "Firebase"],     icon: "bi-check2-square", github: "https://github.com/", live: "#" },
-//   { name: "Weather Dashboard",    tags: ["JavaScript", "API"],   icon: "bi-cloud-sun",     github: "https://github.com/", live: "#" },
-//   { name: "Social Media Clone",   tags: ["Django", "React"],     icon: "bi-chat-heart",    github: "https://github.com/", live: "#" }
-// ];
-
 const projects = [
   {
     name: "AI Powered Evangadi Forum",
@@ -226,12 +216,6 @@ themeBtn.addEventListener("click", () => {
 /* =====================================================
    TYPING ROLE
    ===================================================== */
-// let roleIndex = 0;
-// const roleEl = $("#role");
-// setInterval(() => {
-//   roleIndex = (roleIndex + 1) % roles.length;
-//   roleEl.textContent = roles[roleIndex];
-// }, 2500);
 
 const typed = document.getElementById("role");
 let roleIndex = 0,
@@ -267,16 +251,6 @@ $$(".tech-chip").forEach(chip => chip.style.setProperty("--brand", chip.dataset.
 /* =====================================================
    PROJECTS (animated cards + GitHub links)
    ===================================================== */
-// $("#projGrid").innerHTML = projects.map((p, i) => `
-//   <div class="card-box proj" style="--delay:${i * 0.12}s">
-//     <div class="thumb"><i class="bi ${p.icon} thumb-icon"></i></div>
-//     <b>${p.name}</b>
-//     <div class="tags">${p.tags.map(t => `<span class="tag">${t}</span>`).join("")}</div>
-//     <div class="proj-links">
-//       <a class="gh" href="${p.github}" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
-//       ${p.live ? `<a href="${p.live}" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>` : ""}
-//     </div>
-//   </div>`).join("");
 
   /* ---------- 6. PROJECT CARDS + FILTERS ---------- */
 const tag = (t) => `<span class="tag">${t}</span>`;
@@ -420,9 +394,6 @@ toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smoot
 /* =====================================================
    CONTACT BUTTON
    ===================================================== */
-// $("#sendBtn").addEventListener("click", e => {
-//   e.currentTarget.innerHTML = '<i class="bi bi-check2-circle"></i> Message sent!';
-// });
 
 const form = document.getElementById("form");
 const submitBtn = form.querySelector('button[type="submit"]');
