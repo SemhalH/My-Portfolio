@@ -14,7 +14,7 @@ const projects = [
     tags: ["React", "Node", "MySQL", "RAG"],
     icon: "bi-book-half",
     github: "https://github.com/SemhalH/Evangadi-forum--AI-Powered.git",
-    demo: "#",
+    demo: "https://evangadi-forum-ai-powered-iota.vercel.app/",
   },
   {
     name: "ChatGPT Clone",
@@ -22,7 +22,7 @@ const projects = [
     tags: ["React", "Node"],
     icon: "bi-robot",
     github: "https://github.com/SemhalH/Chat_GPT-Clone.git",
-    demo: "#",
+    demo: "https://chat-gpt-clone-pearl-omega.vercel.app/",
   },
   {
     name: "Netflix Web Clone",
@@ -30,7 +30,7 @@ const projects = [
     tags: ["React"],
     icon: "bi-film",
     github: "https://github.com/SemhalH/Netflix-Web-Clone.git",
-    demo: "#",
+    demo: "https://netflix-web-clone-tfjm.vercel.app/",
   },
   {
     name: "To do list App",
@@ -38,7 +38,7 @@ const projects = [
     tags: ["Flutter", "Dart"],
     icon: "bi-check2-square",
     github: "https://github.com/SemhalH/Todo_list_app_Dio.git",
-    demo: "#",
+    demo: "https://github.com/SemhalH/Todo_list_app_Dio.git",
   },
   {
     name: "Apple Website Clone",
@@ -46,7 +46,7 @@ const projects = [
     tags: ["HTML", "CSS"],
     icon: "bi-apple",
     github: "https://github.com/SemhalH/appleClone.git",
-    demo: "#",
+    demo: "https://appleclone-eosin.vercel.app/",
   },
   {
     name: "Profile setup flow",
