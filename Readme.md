@@ -3,8 +3,7 @@
 
 A responsive personal portfolio with a pink theme, dark/light mode, animated project cards and an interactive tech stack.
 
-[**View Live Site**](https://semhalportfolio.vercel.app) · [**Download Resume**](files/Semhal Habte-CV.pdf)
-
+[**View Live Site**](https://semhalportfolio.vercel.app) 
 ---
 
 ## ✨ Features
